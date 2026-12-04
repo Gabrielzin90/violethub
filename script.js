@@ -1,172 +1,281 @@
-/* ==========================================================
-   VioletHub – script.js
-   COMO ADICIONAR UM SCRIPT: copie um objeto da lista SCRIPTS,
-   edite os campos e faça commit no GitHub.
-   - category: Blox Fruits | Brookhaven | Anime | Simulator | FPS
-     (uma categoria nova vira um filtro automaticamente)
-   - status:   "Working" ou "Atualizado"
-   - updated:  data no formato AAAA-MM-DD
-   - code:     o loadstring (troque SEU-USUARIO/SEU-REPO pelos SEUS links)
-   Os itens abaixo são exemplos: nomes, datas e URLs são fictícios.
-   ========================================================== */
+/* VioletHub – script.js */
 const SCRIPTS = [
-  {
-    name: "Fruit Farm Hub", game: "Blox Fruits", category: "Blox Fruits",
-    status: "Working", version: "v2.3", updated: "2026-12-02",
-    tags: ["Auto Farm", "Keyless"],
-    desc: "Farm automático de níveis e missões, com interface simples.",
-    code: 'loadstring(game:HttpGet("https://raw.githubusercontent.com/SEU-USUARIO/SEU-REPO/main/blox-fruits/fruit-farm.lua"))()'
-  },
-  {
-    name: "Sea Radar ESP", game: "Blox Fruits", category: "Blox Fruits",
-    status: "Atualizado", version: "v1.8", updated: "2026-12-01",
-    tags: ["ESP", "GUI"],
-    desc: "Destaca frutas e eventos do mar no mapa.",
-    code: 'loadstring(game:HttpGet("https://raw.githubusercontent.com/SEU-USUARIO/SEU-REPO/main/blox-fruits/sea-radar.lua"))()'
-  },
-  {
-    name: "Brook Utility", game: "Brookhaven RP", category: "Brookhaven",
-    status: "Working", version: "v3.0", updated: "2026-11-30",
-    tags: ["Teleport", "GUI", "Keyless"],
-    desc: "Menu com teleportes e atalhos de utilidade para o mapa.",
-    code: 'loadstring(game:HttpGet("https://raw.githubusercontent.com/SEU-USUARIO/SEU-REPO/main/brookhaven/utility.lua"))()'
-  },
-  {
-    name: "Summon Helper", game: "Anime Adventures", category: "Anime",
-    status: "Atualizado", version: "v1.5", updated: "2026-12-01",
-    tags: ["Auto Farm", "Keyless"],
-    desc: "Automatiza invocações e a coleta de recompensas diárias.",
-    code: 'loadstring(game:HttpGet("https://raw.githubusercontent.com/SEU-USUARIO/SEU-REPO/main/anime/summon-helper.lua"))()'
-  },
-  {
-    name: "Pet Collector", game: "Pet Simulator", category: "Simulator",
-    status: "Working", version: "v2.1", updated: "2026-11-29",
-    tags: ["Auto Collect", "Anti-AFK"],
-    desc: "Coleta moedas e orbs automaticamente e evita desconexão por inatividade.",
-    code: 'loadstring(game:HttpGet("https://raw.githubusercontent.com/SEU-USUARIO/SEU-REPO/main/simulator/pet-collector.lua"))()'
-  },
-  {
-    name: "Arsenal HUD Tweaks", game: "Arsenal", category: "FPS",
-    status: "Atualizado", version: "v1.2", updated: "2026-11-28",
-    tags: ["GUI", "Keyless"],
-    desc: "Ajustes de mira, campo de visão e HUD para o shooter.",
-    code: 'loadstring(game:HttpGet("https://raw.githubusercontent.com/SEU-USUARIO/SEU-REPO/main/fps/arsenal-hud.lua"))()'
-  }
+// BLOX FRUITS
+{
+name: "Night Hub", game: "Blox Fruits", category: "Blox Fruits",
+status: "Não verificado", version: "Não informada", updated: "2026-12-03",
+tags: ["Blox Fruits"],
+desc: "Script para Blox Fruits. Funcionamento não verificado.",
+code: 'loadstring(game:HttpGet("https://nighthub.site/loader.lua"))()'
+},
+{
+name: "CentuDox", game: "Blox Fruits", category: "Blox Fruits",
+status: "Não verificado", version: "Não informada", updated: "2026-12-03",
+tags: ["Blox Fruits"],
+desc: "Script para Blox Fruits. Funcionamento não verificado.",
+code: 'loadstring(game:HttpGet("https://raw.githubusercontent.com/JustParadozCode/CentuDox-PVP/refs/heads/main/CentuDox.xyz"))()'
+},
+{
+name: "Quantum hub", game: "Blox Fruits", category: "Blox Fruits",
+status: "Não verificado", version: "Não informada", updated: "2026-12-03",
+tags: ["Blox Fruits"],
+desc: "Script para Blox Fruits. Funcionamento não verificado.",
+code: 'loadstring(game:HttpGet("https://raw.githubusercontent.com/flazhy/QuantumOnyx/refs/heads/main/QuantumOnyx.lua"))()'
+},
+{
+name: "Moon hub", game: "Blox Fruits", category: "Blox Fruits",
+status: "Não verificado", version: "Não informada", updated: "2026-12-03",
+tags: ["Blox Fruits"],
+desc: "Script para Blox Fruits. Funcionamento não verificado.",
+code: 'loadstring(game:HttpGet("https://moonhubkey.squareweb.app/loader/MoonHub.v2"))()'
+},
+{
+name: "Ronix Hub", game: "Blox Fruits", category: "Blox Fruits",
+status: "Não verificado", version: "Não informada", updated: "2026-12-03",
+tags: ["Blox Fruits"],
+desc: "Script para Blox Fruits. Funcionamento não verificado.",
+code: 'loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/fda9babd071d6b536a745774b6bc681c.lua"))()'
+},
+{
+name: "Hoho hub", game: "Blox Fruits", category: "Blox Fruits",
+status: "Não verificado", version: "Não informada", updated: "2026-12-03",
+tags: ["Blox Fruits"],
+desc: "Script para Blox Fruits. Funcionamento não verificado.",
+code: 'loadstring(game:HttpGet("https://raw.githubusercontent.com/acsu123/HOHO_H/main/Loading_UI"))()'
+},
+{
+name: "BlueX Hub", game: "Blox Fruits", category: "Blox Fruits",
+status: "Não verificado", version: "Não informada", updated: "2026-12-03",
+tags: ["Blox Fruits"],
+desc: "Script para Blox Fruits. Funcionamento não verificado.",
+code: 'loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-BlueX/BlueX-Hub/refs/heads/main/Main.lua"))()'
+},
+{
+name: "Vxeze Hub", game: "Blox Fruits", category: "Blox Fruits",
+status: "Não verificado", version: "Não informada", updated: "2026-12-03",
+tags: ["Blox Fruits"],
+desc: "Script para Blox Fruits. Funcionamento não verificado.",
+code: 'loadstring(game:HttpGet("https://raw.githubusercontent.com/Dex-Bear/VxezeHubLoader/refs/heads/main/MainHub.lua"))()'
+},
+
+// STEAL A BRAINROT
+{
+name: "Auto Steal", game: "Steal a Brainrot", category: "Steal a Brainrot",
+status: "Não verificado", version: "Não informada", updated: "2026-12-03",
+tags: ["Steal a Brainrot"],
+desc: "Script para Steal a Brainrot. Funcionamento não verificado.",
+code: 'loadstring(game:HttpGet("https://cdn.luaprotect.dev/u/1979e5/GNDhmE_t15BK7OrC"))()'
+},
+{
+name: "Irish Duels Fins", game: "Steal a Brainrot", category: "Steal a Brainrot",
+status: "Não verificado", version: "Não informada", updated: "2026-12-03",
+tags: ["Steal a Brainrot"],
+desc: "Script para Steal a Brainrot. Funcionamento não verificado.",
+code: 'loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/528e721b7d305b523c81dbbc9c198dac.lua"))()'
+},  {
+name: "Skin de base", game: "Steal a Brainrot", category: "Steal a Brainrot",
+status: "Não verificado", version: "Não informada", updated: "2026-12-03",
+tags: ["Steal a Brainrot"],
+desc: "Script para Steal a Brainrot. Funcionamento não verificado.",
+code: 'loadstring(game:HttpGet("https://raw.githubusercontent.com/script-Ez/Scripts/main/SKIN-BASE.lua"))()'
+},
+{
+name: "Target Duels", game: "Steal a Brainrot", category: "Steal a Brainrot",
+status: "Não verificado", version: "Não informada", updated: "2026-12-03",
+tags: ["Steal a Brainrot"],
+desc: "Script para Steal a Brainrot. Funcionamento não verificado.",
+code: 'loadstring(game:HttpGet("https://raw.githubusercontent.com/ScriptLuaSource/Target/refs/heads/main/TargetHub"))()'
+},
+{
+name: "Clover Duels", game: "Steal a Brainrot", category: "Steal a Brainrot",
+status: "Não verificado", version: "Não informada", updated: "2026-12-03",
+tags: ["Steal a Brainrot"],
+desc: "Script para Steal a Brainrot. Funcionamento não verificado.",
+code: 'loadstring(game:HttpGet("https://raw.githubusercontent.com/ZLHubOp/v3ntDuels/refs/heads/main/v3nthud"))()'
+},
+{
+name: "ZL Trader", game: "Steal a Brainrot", category: "Steal a Brainrot",
+status: "Não verificado", version: "Não informada", updated: "2026-12-03",
+tags: ["Steal a Brainrot"],
+desc: "Script para Steal a Brainrot. Funcionamento não verificado.",
+code: 'loadstring(game:HttpGet("https://raw.githubusercontent.com/script-Ez/Scripts/main/ZL_TREND.lua"))()'
+},
+{
+name: "Code sniper", game: "Steal a Brainrot", category: "Steal a Brainrot",
+status: "Não verificado", version: "Não informada", updated: "2026-12-03",
+tags: ["Steal a Brainrot"],
+desc: "Script para Steal a Brainrot. Funcionamento não verificado.",
+code: 'loadstring(game:HttpGet("https://raw.githubusercontent.com/script-Ez/Scripts/main/Codesniper.lua"))()'
+},
+{
+name: "1of1", game: "Steal a Brainrot", category: "Steal a Brainrot",
+status: "Não verificado", version: "Não informada", updated: "2026-12-03",
+tags: ["Steal a Brainrot"],
+desc: "Script para Steal a Brainrot. Funcionamento não verificado.",
+code: 'loadstring(game:HttpGet("https://raw.githubusercontent.com/script-Ez/Scripts/main/1OF1.lua"))()'
+},
+{
+name: "MvP Duels", game: "Steal a Brainrot", category: "Steal a Brainrot",
+status: "Não verificado", version: "Não informada", updated: "2026-12-03",
+tags: ["Steal a Brainrot"],
+desc: "Script para Steal a Brainrot. Funcionamento não verificado.",
+code: 'loadstring(game:HttpGet("https://gist.githubusercontent.com/dianalareina33-png/4f69b2c99648deb2743676777cde6ec0/raw/4108f08f708831cade41383397b2f3d1e31572c8/HALOWENN"))()'
+},
+
+// VOX SEA
+{
+name: "Archivist Hub", game: "Vox Sea", category: "Vox Sea",
+status: "Não verificado", version: "Não informada", updated: "2026-12-03",
+tags: ["Vox Sea"],
+desc: "Script para Vox Sea. Funcionamento não verificado.",
+code: 'loadstring(game:HttpGet("https://arcway.pages.dev/protected/78f5e7ca-3fea-4afe-834f-d056d8edd731"))()'
+},
+{
+name: "Aetheris Hub", game: "Vox Sea", category: "Vox Sea",
+status: "Não verificado", version: "Não informada", updated: "2026-12-03",
+tags: ["Vox Sea"],
+desc: "Script para Vox Sea. Funcionamento não verificado.",
+code: 'loadstring(game:HttpGet("https://getaetherishub.com/loader.lua"))()'
+},  // STEAL A EGG
+{
+name: "Bee all script", game: "Steal a Egg", category: "Steal a Egg",
+status: "Não verificado", version: "Não informada", updated: "2026-12-03",
+tags: ["Steal a Egg"],
+desc: "Script para Steal a Egg. Funcionamento não verificado.",
+code: 'loadstring(game:HttpGet("https://flowauth.net/v1/loaders/026c52c6ec62cd086277f45a113a680a.lua"))()'
+}
 ];
 
 /* ---------- Referências e estado ---------- */
-const $ = s => document.querySelector(s);
-const grid = $('#grid'), chips = $('#jogos'), empty = $('#empty'), count = $('#count');
-const modal = $('#modal'), mCode = $('#m-code'), mCopy = $('#m-copy');
-let cat = 'Todos', query = '', timer;
+const $ = (selector) => document.querySelector(selector);
 
-const fmt = d => d.split('-').reverse().join('/');   // AAAA-MM-DD -> DD/MM/AAAA
-const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const grid = $("#grid");
+const chips = $("#jogos");
+const empty = $("#empty");
+const count = $("#count");
+const modal = $("#modal");
+const mTitle = $("#m-title");
+const mMeta = $("#m-meta");
+const mDesc = $("#m-desc");
+const mCode = $("#m-code");
+const mClose = $("#m-close");
+const mCopy = $("#m-copy");
 
-/* ---------- Filtros por jogo/categoria ---------- */
+let activeGame = "Todos";
+let searchTerm = "";
+
 function renderChips() {
-  const cats = ['Todos', ...new Set(SCRIPTS.map(s => s.category))];
-  chips.innerHTML = cats.map(c =>
-    `<button class="chip" aria-pressed="${c === cat}" data-cat="${esc(c)}">${esc(c)}</button>`).join('');
+const games = ["Todos", ...new Set(SCRIPTS.map((script) => script.category))];
+
+chips.innerHTML = games.map((game) =>   <button class="chip ${game === activeGame ? "active" : ""}" data-game="${game}">   ${game}   </button>  ).join("");
+
+chips.querySelectorAll("[data-game]").forEach((button) => {
+button.addEventListener("click", () => {
+activeGame = button.dataset.game;
+renderChips();
+render();
+});
+});
 }
 
-/* ---------- Cards do catálogo ---------- */
 function render() {
-  const q = query.trim().toLowerCase();
-  const list = SCRIPTS.map((s, i) => ({ ...s, i })).filter(s =>
-    (cat === 'Todos' || s.category === cat) &&
-    (!q || [s.name, s.game, s.category, ...s.tags].join(' ').toLowerCase().includes(q)));
+const filtered = SCRIPTS.filter((script) => {
+const matchesGame = activeGame === "Todos" || script.category === activeGame;
+const term = searchTerm.toLowerCase();
 
-  grid.innerHTML = list.map(s => `
-    <article class="card">
-      <div><h3>${esc(s.name)}</h3><span class="game">${esc(s.game)}</span></div>
-      <div class="row"><span class="status">${esc(s.status)}</span><span>${esc(s.version)}</span></div>
-      <p class="muted small">${esc(s.desc)}</p>
-      <div class="tags">${s.tags.map(t => `<span>${esc(t)}</span>`).join('')}</div>
-      <span class="muted small">Última atualização: ${fmt(s.updated)}</span>
-      <button class="btn" data-open="${s.i}">Ver Script / Loadstring</button>
-    </article>`).join('');
+const matchesSearch =  
+  script.name.toLowerCase().includes(term) ||  
+  script.game.toLowerCase().includes(term) ||  
+  script.desc.toLowerCase().includes(term) ||  
+  script.tags.join(" ").toLowerCase().includes(term);  
 
-  empty.hidden = list.length > 0;
-  count.textContent = `${list.length} script${list.length === 1 ? '' : 's'} encontrado${list.length === 1 ? '' : 's'}`;
+return matchesGame && matchesSearch;
+
+});
+
+count.textContent = ${filtered.length} scripts;
+empty.hidden = filtered.length !== 0;
+
+grid.innerHTML = filtered.map((script) => {
+const index = SCRIPTS.indexOf(script);
+
+return `  
+  <article class="card">  
+    <div class="game">${script.game}</div>  
+    <h3>${script.name}</h3>  
+    <div class="row">  
+      <span class="status">${script.status}</span>  
+      <span class="muted">${script.updated}</span>  
+    </div>  
+    <p>${script.desc}</p>  
+    <div class="tags">  
+      ${script.tags.map((tag) => `<span>${tag}</span>`).join("")}  
+    </div>  
+    <button class="btn" data-open="${index}">Ver script</button>  
+  </article>  
+`;
+
+}).join("");
+
+grid.querySelectorAll("[data-open]").forEach((button) => {
+button.addEventListener("click", () => {
+openModal(Number(button.dataset.open));
+});
+});
 }
 
-chips.addEventListener('click', e => {
-  const b = e.target.closest('.chip');
-  if (!b) return;
-  cat = b.dataset.cat;
-  renderChips();
-  render();
-});
+function openModal(index) {
+const script = SCRIPTS[index];
 
-/* ---------- Busca (navbar e catálogo ficam sincronizadas) ---------- */
-const inputs = document.querySelectorAll('[data-search]');
-inputs.forEach(inp => {
-  inp.addEventListener('input', () => {
-    query = inp.value;
-    inputs.forEach(o => { o.value = query; });
-    render();
-  });
-  inp.addEventListener('keydown', e => { if (e.key === 'Enter') $('#scripts').scrollIntoView(); });
-});
+mTitle.textContent = script.name;
+mMeta.textContent = ${script.game} • ${script.status} • ${script.version};
+mDesc.textContent = script.desc;
+mCode.textContent = script.code;
 
-/* ---------- Modal com o loadstring ---------- */
-grid.addEventListener('click', e => {
-  const b = e.target.closest('[data-open]');
-  if (!b) return;
-  const s = SCRIPTS[b.dataset.open];
-  $('#m-title').textContent = s.name;
-  $('#m-meta').innerHTML = [s.game, s.status, s.version, 'Atualizado em ' + fmt(s.updated)]
-    .map(t => `<span>${esc(t)}</span>`).join('');
-  $('#m-desc').textContent = s.desc;
-  mCode.textContent = s.code;
-  resetCopy();
-  modal.showModal();
-});
-
-$('#m-close').addEventListener('click', () => modal.close());
-modal.addEventListener('click', e => {            // clique fora da caixa fecha o modal
-  const r = modal.getBoundingClientRect();
-  if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) modal.close();
-});
-
-/* ---------- Botão Copiar código ---------- */
-function resetCopy() {
-  clearTimeout(timer);
-  mCopy.textContent = 'Copiar código';
-  mCopy.classList.remove('ok');
+modal.showModal();
 }
 
-mCopy.addEventListener('click', async () => {
-  const text = mCode.textContent;
-  try {
-    await navigator.clipboard.writeText(text);
-  } catch {                                       // plano B para navegadores sem Clipboard API
-    const t = document.createElement('textarea');
-    t.value = text;
-    modal.append(t);                              // dentro do <dialog> para o foco funcionar
-    t.select();
-    document.execCommand('copy');
-    t.remove();
-  }
-  mCopy.textContent = '✔ Copiado!';
-  mCopy.classList.add('ok');
-  clearTimeout(timer);
-  timer = setTimeout(resetCopy, 2000);
+document.querySelectorAll("[data-search]").forEach((input) => {
+input.addEventListener("input", () => {
+searchTerm = input.value;
+
+document.querySelectorAll("[data-search]").forEach((other) => {  
+  if (other !== input) other.value = searchTerm;  
+});  
+
+render();
+
+});
 });
 
-/* ---------- Menu mobile ---------- */
-const burger = $('#burger'), menu = $('#menu');
-burger.addEventListener('click', () => {
-  burger.setAttribute('aria-expanded', menu.classList.toggle('open'));
-});
-menu.addEventListener('click', e => {
-  if (e.target.tagName === 'A') {
-    menu.classList.remove('open');
-    burger.setAttribute('aria-expanded', 'false');
-  }
+mClose.addEventListener("click", () => modal.close());
+
+modal.addEventListener("click", (event) => {
+if (event.target === modal) modal.close();
 });
 
-/* ---------- Início ---------- */
+mCopy.addEventListener("click", async () => {
+try {
+await navigator.clipboard.writeText(mCode.textContent);
+mCopy.textContent = "Copiado!";
+
+setTimeout(() => {  
+  mCopy.textContent = "Copiar";  
+}, 1500);
+
+} catch {
+mCopy.textContent = "Erro ao copiar";
+}
+});
+
+const burger = $("#burger");
+const menu = $("#menu");
+
+if (burger && menu) {
+burger.addEventListener("click", () => {
+menu.classList.toggle("open");
+});
+}
+
 renderChips();
 render();
