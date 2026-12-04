@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VioletHub – Catálogo de scripts para Roblox</title>
+<meta name="description" content="Catálogo organizado de scripts para jogos do Roblox: Blox Fruits, Brookhaven, Anime, Simulator e FPS.">
+<meta name="theme-color" content="#0b0713">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E💜%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#top"><span class="logo-mark">◆</span>Violet<b>Hub</b></a>
+    <nav id="menu" class="links" aria-label="Principal">
+      <a href="#scripts">Scripts</a>
+      <a href="#jogos">Jogos</a>
+      <a href="#como-usar">Como Usar</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <input class="search" data-search type="search" placeholder="Busca rápida…" aria-label="Busca rápida">
+    <a class="btn btn-sm" href="https://github.com/SEU-USUARIO/SEU-REPO/issues/new" target="_blank" rel="noopener">Enviar Script</a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero wrap">
+    <div>
+      <h1>Scripts para Roblox, organizados em um só lugar</h1>
+      <p class="lead">Encontre scripts atualizados para os jogos mais jogados, leia o código antes de usar e copie o loadstring com um clique.</p>
+      <div class="badges">
+        <span>Atualizado</span><span>Código visível</span><span>Compatível com GitHub Pages</span>
+      </div>
+      <div class="cta">
+        <a class="btn" href="#scripts">Explorar Scripts</a>
+        <a class="btn ghost" href="#como-usar">Guia Rápido</a>
+      </div>
+    </div>
+    <div class="codewin" aria-hidden="true">
+      <div class="dots"><i></i><i></i><i></i></div>
+<pre><span class="c">-- cole no seu executor</span>
+<span class="k">loadstring</span>(game:<span class="f">HttpGet</span>(<span class="s">"https://raw.githubusercontent.com/.../script.lua"</span>))()</pre>
+    </div>
+  </section>
+
+  <!-- CATÁLOGO -->
+  <section id="scripts" class="wrap sec">
+    <h2>Catálogo de scripts</h2>
+    <div class="toolbar">
+      <div id="jogos" class="chips" aria-label="Filtrar por jogo"></div>
+      <input class="search" data-search type="search" placeholder="Buscar por script ou jogo…" aria-label="Buscar no catálogo">
+    </div>
+    <p id="count" class="muted small" aria-live="polite"></p>
+    <div id="grid" class="grid"></div>
+    <p id="empty" class="empty" hidden>Nenhum script encontrado. Tente outro termo ou escolha outro jogo.</p>
+  </section>
+
+  <!-- COMO EXECUTAR -->
+  <section id="como-usar" class="wrap sec">
+    <h2>Como executar</h2>
+    <ol class="steps">
+      <li><span>1</span><h3>Escolha o script</h3><p>Clique em “Ver Script” no card do jogo que você quer.</p></li>
+      <li><span>2</span><h3>Leia e copie</h3><p>Revise o código no modal e clique em “Copiar código”.</p></li>
+      <li><span>3</span><h3>Abra seu executor</h3><p>Entre no jogo pelo Roblox e abra o executor de sua confiança.</p></li>
+      <li><span>4</span><h3>Cole e execute</h3><p>Cole o loadstring no editor do executor e execute.</p></li>
+    </ol>
+    <div class="notice"><b>Aviso de segurança e compatibilidade.</b> Executores e scripts de terceiros não são oficiais, podem violar os Termos de Uso do Roblox (com risco de suspensão da conta) e podem conter malware. Leia o código, use só fontes confiáveis e nunca execute o que você não entende. A compatibilidade varia conforme o executor e a versão do Roblox.</div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="wrap sec">
+    <h2>FAQ e avisos</h2>
+    <details><summary>Como adiciono novos scripts no repositório?</summary><p>Abra o <code>script.js</code>, ache a lista <code>SCRIPTS</code>, copie um item, edite os campos e faça commit. O GitHub Pages atualiza o site em poucos minutos.</p></details>
+    <details><summary>Por que um script para de funcionar?</summary><p>O Roblox atualiza o cliente com frequência e os jogos mudam seus sistemas. Isso quebra scripts e executores até que sejam corrigidos. Confira a data e o status no card.</p></details>
+    <details><summary>O que significa “Keyless”?</summary><p>Que o script não exige chave de acesso (key system) para funcionar.</p></details>
+    <details><summary>Os scripts são seguros?</summary><p>Nenhum script de terceiros tem garantia. Leia o loadstring e o código do link antes de executar e desconfie de código ofuscado ou de downloads extras.</p></details>
+    <details><summary>Posso ser banido por usar scripts?</summary><p>Sim. Scripts e executores de terceiros podem violar os Termos de Uso do Roblox e levar à suspensão da conta. O uso é por sua conta e risco.</p></details>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="foot">
+  <div class="wrap">
+    <p><b>VioletHub</b> – feito com 💜 em HTML, CSS e JavaScript puro.</p>
+    <p class="links2">
+      <a href="https://create.roblox.com/docs" target="_blank" rel="noopener">Roblox Docs</a>
+      <a href="https://docs.github.com/pages" target="_blank" rel="noopener">GitHub Pages</a>
+      <a href="https://discord.gg/SEU-CONVITE" target="_blank" rel="noopener">Discord</a>
+    </p>
+    <p class="muted small">Este site é apenas um catálogo informativo e organizador de scripts. Não é afiliado, associado ou endossado pela Roblox Corporation.</p>
+  </div>
+</footer>
+
+<!-- MODAL DO SCRIPT -->
+<dialog id="modal" aria-labelledby="m-title">
+  <div class="m-head">
+    <h3 id="m-title"></h3>
+    <button class="x" id="m-close" aria-label="Fechar">✕</button>
+  </div>
+  <div id="m-meta" class="tags"></div>
+  <p id="m-desc" class="muted"></p>
+  <pre><code id="m-code"></code></pre>
+  <div class="m-foot">
+    <button class="btn" id="m-copy">Copiar código</button>
+    <span class="muted small">Revise o código antes de executar.</span>
+  </div>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
