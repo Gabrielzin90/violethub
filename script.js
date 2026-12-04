@@ -146,6 +146,7 @@ desc: "Script para Steal a Egg. Funcionamento não verificado.",
 code: 'loadstring(game:HttpGet("https://flowauth.net/v1/loaders/026c52c6ec62cd086277f45a113a680a.lua"))()'
 }
 ];
+
 /* ---------- Referências e estado ---------- */
 const $ = (selector) => document.querySelector(selector);
 
@@ -165,116 +166,116 @@ let activeGame = "Todos";
 let searchTerm = "";
 
 function renderChips() {
-const games = ["Todos", ...new Set(SCRIPTS.map((script) => script.category))];
+  const games = ["Todos", ...new Set(SCRIPTS.map((script) => script.category))];
 
-chips.innerHTML = games.map((game) =>   <button class="chip ${game === activeGame ? "active" : ""}" data-game="${game}">   ${game}   </button>  ).join("");
+  chips.innerHTML = games.map((game) => `
+    <button class="chip ${game === activeGame ? "active" : ""}" data-game="${game}">
+      ${game}
+    </button>
+  `).join("");
 
-chips.querySelectorAll("[data-game]").forEach((button) => {
-button.addEventListener("click", () => {
-activeGame = button.dataset.game;
-renderChips();
-render();
-});
-});
+  chips.querySelectorAll("[data-game]").forEach((button) => {
+    button.addEventListener("click", () => {
+      activeGame = button.dataset.game;
+      renderChips();
+      render();
+    });
+  });
 }
 
 function render() {
-const filtered = SCRIPTS.filter((script) => {
-const matchesGame = activeGame === "Todos" || script.category === activeGame;
-const term = searchTerm.toLowerCase();
+  const filtered = SCRIPTS.filter((script) => {
+    const matchesGame = activeGame === "Todos" || script.category === activeGame;
+    const term = searchTerm.toLowerCase();
 
-const matchesSearch =  
-  script.name.toLowerCase().includes(term) ||  
-  script.game.toLowerCase().includes(term) ||  
-  script.desc.toLowerCase().includes(term) ||  
-  script.tags.join(" ").toLowerCase().includes(term);  
+    const matchesSearch =
+      script.name.toLowerCase().includes(term) ||
+      script.game.toLowerCase().includes(term) ||
+      script.desc.toLowerCase().includes(term) ||
+      script.tags.join(" ").toLowerCase().includes(term);
 
-return matchesGame && matchesSearch;
+    return matchesGame && matchesSearch;
+  });
 
-});
+  count.textContent = `${filtered.length} scripts`;
+  empty.hidden = filtered.length !== 0;
 
-count.textContent = ${filtered.length} scripts;
-empty.hidden = filtered.length !== 0;
+  grid.innerHTML = filtered.map((script) => {
+    const index = SCRIPTS.indexOf(script);
 
-grid.innerHTML = filtered.map((script) => {
-const index = SCRIPTS.indexOf(script);
+    return `
+      <article class="card">
+        <div class="game">${script.game}</div>
+        <h3>${script.name}</h3>
+        <div class="row">
+          <span class="status">${script.status}</span>
+          <span class="muted">${script.updated}</span>
+        </div>
+        <p>${script.desc}</p>
+        <div class="tags">
+          ${script.tags.map((tag) => `<span>${tag}</span>`).join("")}
+        </div>
+        <button class="btn" data-open="${index}">Ver script</button>
+      </article>
+    `;
+  }).join("");
 
-return `  
-  <article class="card">  
-    <div class="game">${script.game}</div>  
-    <h3>${script.name}</h3>  
-    <div class="row">  
-      <span class="status">${script.status}</span>  
-      <span class="muted">${script.updated}</span>  
-    </div>  
-    <p>${script.desc}</p>  
-    <div class="tags">  
-      ${script.tags.map((tag) => `<span>${tag}</span>`).join("")}  
-    </div>  
-    <button class="btn" data-open="${index}">Ver script</button>  
-  </article>  
-`;
-
-}).join("");
-
-grid.querySelectorAll("[data-open]").forEach((button) => {
-button.addEventListener("click", () => {
-openModal(Number(button.dataset.open));
-});
-});
+  grid.querySelectorAll("[data-open]").forEach((button) => {
+    button.addEventListener("click", () => {
+      openModal(Number(button.dataset.open));
+    });
+  });
 }
 
 function openModal(index) {
-const script = SCRIPTS[index];
+  const script = SCRIPTS[index];
 
-mTitle.textContent = script.name;
-mMeta.textContent = ${script.game} • ${script.status} • ${script.version};
-mDesc.textContent = script.desc;
-mCode.textContent = script.code;
+  mTitle.textContent = script.name;
+  mMeta.textContent = `${script.game} • ${script.status} • ${script.version}`;
+  mDesc.textContent = script.desc;
+  mCode.textContent = script.code;
 
-modal.showModal();
+  modal.showModal();
 }
 
 document.querySelectorAll("[data-search]").forEach((input) => {
-input.addEventListener("input", () => {
-searchTerm = input.value;
+  input.addEventListener("input", () => {
+    searchTerm = input.value;
 
-document.querySelectorAll("[data-search]").forEach((other) => {  
-  if (other !== input) other.value = searchTerm;  
-});  
+    document.querySelectorAll("[data-search]").forEach((other) => {
+      if (other !== input) other.value = searchTerm;
+    });
 
-render();
-
-});
+    render();
+  });
 });
 
 mClose.addEventListener("click", () => modal.close());
 
 modal.addEventListener("click", (event) => {
-if (event.target === modal) modal.close();
+  if (event.target === modal) modal.close();
 });
 
 mCopy.addEventListener("click", async () => {
-try {
-await navigator.clipboard.writeText(mCode.textContent);
-mCopy.textContent = "Copiado!";
+  try {
+    await navigator.clipboard.writeText(mCode.textContent);
+    mCopy.textContent = "Copiado!";
 
-setTimeout(() => {  
-  mCopy.textContent = "Copiar";  
-}, 1500);
-
-} catch {
-mCopy.textContent = "Erro ao copiar";
-}
+    setTimeout(() => {
+      mCopy.textContent = "Copiar";
+    }, 1500);
+  } catch {
+    mCopy.textContent = "Erro ao copiar";
+  }
 });
 
 const burger = $("#burger");
 const menu = $("#menu");
 
 if (burger && menu) {
-burger.addEventListener("click", () => {
-menu.classList.toggle("open");
-});
+  burger.addEventListener("click", () => {
+    menu.classList.toggle("open");
+  });
 }
 
 renderChips();
